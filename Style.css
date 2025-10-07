@@ -1,0 +1,113 @@
+.wrapper{
+    width: 1000px;
+    height: 1000px;
+    background-color: #efe9e3;
+    margin: 0 auto;
+}
+
+.container{
+    width: 800px;
+    /* background-color: #b3b3b3; */
+    height: 1000px;
+    margin: 0 auto;
+}
+.title{
+    width: 800px;
+    height: 100px;
+    background-color: #ede8e2;
+    display: flex;
+    align-items: center;
+}
+
+.text{
+    color: #626473;
+}
+
+.image{
+    width: 100px;
+    height: 100px;
+}
+
+.title > .image{
+    width: 380px;
+    height: 80px;
+}
+
+.card-container{
+    width: 800px;
+    /* background-color: #b3b3b3; */
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.card{
+    width: 120px;
+    height: 194px;
+    position: relative;
+    margin: 15px;
+    top: 0;
+    right: 0;
+    transition: top 0.5s ease-out, right 0.5s ease-out;
+}
+.card:hover{
+    cursor: pointer;
+    top: -10px;
+    right: -10px;
+}
+.card > .card-basePlate{
+    position: absolute;
+    width: 120px;
+    height: 194px;
+    z-index: 0;
+}
+.card > .card-npc{
+    position: absolute;
+    width: 120px;
+    height: 194px;
+    z-index: 10;
+}
+.card > .card-property1{
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    z-index: 20;
+}
+.card > .card-property2{
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    top: 30px;
+    left: 5px;
+    z-index: 30;
+}
+.card > .card-cover{
+    position: absolute;
+    width: 120px;
+    height: 194px;
+    z-index: 40;
+}
+.card > .card-leavl{
+    position: absolute;
+    width: 57px;
+    height: 15px;
+    z-index: 50;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.card > .card-text{
+    position: absolute;
+    z-index: 100;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
